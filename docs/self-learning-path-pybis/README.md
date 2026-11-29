@@ -20,7 +20,7 @@ The workshop has two complementary parts:
 | Resource | Description |
 |---|---|
 | [Workshop overview and agenda](workshop-pybis-level0/pybis_workshop_overview.html) | Workshop objectives, preparation, learning outcomes, and five-hour agenda. |
-| [Computer setup guide](workshop-pybis-level0/pybis_workshop_setup.html) | Instructions for setting up VS Code, Miniforge, Python, pyBIS, and Jupyter. |
+| [Computer setup guide](https://bamresearch.github.io/openBIS-data-store-tutorials/pybis-computer-setup/) | Instructions for setting up VS Code, Miniforge, Python, pyBIS, and Jupyter. |
 | [Data modelling group activity](workshop-pybis-level0/data_modelling_group_activity.html) | Collaborative exercise for mapping research workflows and identifying data modelling and traceability requirements. |
 | [Research Workflow Canvas](workshop-pybis-level0/research_workflow_canvas.html) | Template for documenting workflows, inputs, outputs, metadata, relationships, and candidate object types. |
 
@@ -30,7 +30,7 @@ The workshop folder also contains supporting images for the setup instructions. 
 
 Completing the [Lab Notebook tutorial](https://bamresearch.github.io/openBIS-data-store-tutorials/lab-notebook/) beforehand is strongly recommended but not mandatory.
 
-Follow the [computer setup guide](workshop-pybis-level0/pybis_workshop_setup.html) to prepare your Python environment, and bring a research workflow you can discuss during the group activity.
+Follow the [computer setup guide](https://bamresearch.github.io/openBIS-data-store-tutorials/pybis-computer-setup/) to prepare your Python environment, and bring a research workflow you can discuss during the group activity.
 
 ## Browse the workshop
 
