@@ -30,29 +30,39 @@ Start with the research data representation guideline, then follow the tutorials
 
 This learning path introduces **pyBIS**, the Python API for openBIS, and explores programmatic data management.
 
-> **Work in progress:** This self-learning path is currently under development. For now, it includes the introductory workshop prepared for the **Data Store Days at BAM (11–13 November 2026)**. Additional learning materials will be added as the learning path evolves.
+> **Work in progress:** This self-learning path is currently under development. For now, it includes the introductory pyBIS workshop originally prepared for the **Data Store Days at BAM (11–13 November 2026)**. Additional learning materials will be added as the learning path evolves.
 
 #### Workshop: pyBIS Level 0
 
-**Beyond the GUI: Hands-On with pyBIS and Data Modelling for Research Workflows**
+**Beyond the GUI: Hands-On with pyBIS**
 
-This five-hour introductory workshop is designed for researchers interested in interacting with the openBIS Data Store using Python and exploring how research workflows can be modelled in openBIS. No prior Python experience is required.
+This 3.5-hour introductory workshop is designed for researchers interested in interacting with the openBIS Data Store using Python. No prior Python experience is required.
 
-The workshop combines two complementary parts:
+Participants learn how to retrieve and filter research objects, modify metadata, automate data uploads, and export information using pyBIS.
 
-- **Hands-on pyBIS (3.5 hours):** Introduction to programmatic interaction with openBIS, including retrieving and filtering research objects, modifying metadata, automating data uploads, and exporting information.
-- **Conceptual data modelling (1.5 hours):** Exploring how research workflows, objects, metadata, and relationships can be represented in openBIS to support data organization and traceability.
+The workshop materials include an overview and agenda, computer setup instructions, a workshop start page, and a guided Jupyter Notebook.
 
-The workshop materials include an overview and agenda, computer setup instructions, a collaborative data modelling activity, and a Research Workflow Canvas.
+**[pyBIS Self-Learning Path](docs/self-learning-path-pybis/README.md)**
 
-**[PyBIS Self-Learning Path](docs/self-learning-path-pybis/README.md)**
+## Data modelling workshop
+
+**From Research Workflows to Data Models in openBIS-Data Store**
+
+This independent 1.5-hour workshop explores how research workflows, objects, metadata, and relationships can be represented in openBIS to support data organization and traceability.
+
+In small groups, participants develop an initial data modelling proposal based on a research workflow, considering existing BAM object types and potential new types.
+
+The workshop materials include an overview and agenda, a collaborative data modelling group activity, and a Research Workflow Canvas.
+
+**[Research Data Modelling Workshop](https://bamresearch.github.io/openBIS-data-store-tutorials/workshop_data_modelling/)**
 
 ## Using this repository
 
-Choose the self-learning path that best matches your needs:
+Choose the learning path or workshop that best matches your needs:
 
 - **GUI learning path:** Follow the tutorials in the table above to learn how to organize research data, document experiments, and manage Inventory items through the openBIS graphical user interface.
-- **pyBIS learning path:** Explore the introductory workshop and supporting materials to learn about programmatic interaction with openBIS and data modelling.
+- **pyBIS learning path:** Explore the introductory workshop and supporting materials to learn about programmatic interaction with openBIS.
+- **Research data modelling workshop:** Explore how research workflows can be represented in openBIS through objects, metadata, and relationships to support data organization and traceability.
 
 To browse the source files and supporting resources, use the [repository's file listing](https://github.com/BAMresearch/openBIS-data-store-tutorials/tree/main).
 
@@ -61,7 +71,9 @@ To browse the source files and supporting resources, use the [repository's file 
 Tutorials and learning materials are organized by topic. In addition to the tutorial folders:
 
 - [`docs/`](docs/) contains documentation, materials intended for publication, and self-learning resources.
-  - [`self-learning-path-pybis/`](docs/self-learning-path-pybis/) contains learning materials on pyBIS and data modelling, starting with the [`workshop-pybis-level0/`](docs/self-learning-path-pybis/workshop-pybis-level0/) prepared for the Data Store Days at BAM.
+  - [`self-learning-path-pybis/`](docs/self-learning-path-pybis/) contains learning materials on programmatic interaction with openBIS using pyBIS, starting with the [`workshop-pybis-level0/`](docs/self-learning-path-pybis/workshop-pybis-level0/).
+  - [`pybis-computer-setup/`](docs/pybis-computer-setup/) provides the permanent entry point to the pyBIS computer setup guide.
+  - [`workshop_data_modelling/`](docs/workshop_data_modelling/) contains the independent research data modelling workshop, including its overview and agenda, group activity, and Research Workflow Canvas.
 - [`openbis-tutorials-template/`](openbis-tutorials-template/) contains a template for creating tutorials.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) explains how to contribute.
 

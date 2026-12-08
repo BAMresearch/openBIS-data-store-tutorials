@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Beyond the GUI: Hands-On with pyBIS and Data Modelling for Research Workflows</title><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Beyond the GUI: Hands-On with pyBIS</title><style>
 :root {
       --primary: #003366;
       --secondary: #1370bc;
@@ -30,7 +30,7 @@
       font-family: Arial, sans-serif;
       line-height: 1.65;
     }
-    
+
 
     header {
       margin-bottom: 2rem;
@@ -361,7 +361,7 @@ figcaption::before {
       }
     }
 
-  
+
 /* Workshop-specific elements using the same tutorial visual language */
 main { width:100%; }
 .subtitle { color:#2d3a45; font-size:1.05rem; }
@@ -393,7 +393,7 @@ pre code {padding:0; background:transparent; white-space:pre;}
 .blank {border-bottom:1px dotted #a5b1bd;min-height:1.6rem;margin:.4rem 0}
 @media(max-width:720px){.canvas-grid{grid-template-columns:1fr}.canvas-wide{grid-column:auto}}
 @media print {.action-row,.toc,.back-to-top,.toolbar{display:none!important}body{max-width:none;padding:.25in}.canvas-box{break-inside:avoid}.step{break-inside:avoid}}
-</style></head><body><main id="top"><header><h1>Beyond the GUI: Hands-On with pyBIS and Data Modelling for Research Workflows</h1><p class="lead">Five-hour user-friendly workshop combining Python-based research data management and collaborative research workflow modelling.</p></header>
+</style></head><body><main id="top"><header><h1>Beyond the GUI: Hands-On with pyBIS</h1><p class="lead">A 3.5-hour user-friendly workshop on pyBIS, the Python interface for managing research data more efficiently in openBIS-Data Store.</p></header>
 <div class="toolbar"><button onclick="window.print()">Print / Save as PDF</button></div>
 <nav class="toc"><strong>Contents</strong><ul>
   <li><a href="#description">1. Workshop description</a></li>
@@ -401,19 +401,19 @@ pre code {padding:0; background:transparent; white-space:pre;}
   <li><a href="#agenda">3. Agenda</a></li>
 </ul></nav>
 <section class="step" id="description"><h2>1. Workshop description</h2>
-<p>Discover how to manage your research data more efficiently in <strong>openBIS</strong> using Python, and learn how to represent your research workflows in openBIS-Data Store.</p>
-<p>This five-hour workshop combines <strong>hands-on pyBIS (3.5 hours)</strong> with a separate <strong>conceptual data modelling session (1.5 hours)</strong>. The data modelling activity does not require pyBIS.</p>
-<h3>Part 1 — Get hands-on with pyBIS</h3><p>Using a guided Jupyter Notebook, you will connect to openBIS, retrieve your data, upload data, explore and filter objects, modify metadata and export results. You will also see how Python can simplify repetitive data management operations that would otherwise require several GUI interactions.</p>
+<p>Discover how to go beyond the graphical user interface (GUI) of <strong>openBIS-Data Store</strong> by using pyBIS to manage your research data.</p>
+<p>Through guided exercises in a Jupyter Notebook, you will gain practical experience in research data management with Python, without requiring prior programming experience.</p>
+<h3>Part 1 — Get hands-on with pyBIS</h3><p>You will connect to openBIS, retrieve data, explore and filter objects, modify metadata, upload data and export results. You will also see how Python can simplify repetitive data management operations that would otherwise require several GUI interactions.</p>
 <p><strong>Two starting paths:</strong> If you completed the GUI Lab Notebook tutorial, you can reuse your existing objects. If not, guided setup cells help you prepare the minimum training objects required for the exercises.</p>
-<h3>Part 2 — Explore data modelling for research workflows</h3><p>Learn how research activities, samples, results and their relationships can be represented in openBIS to support documentation and traceability. In small groups, develop a first draft of a workflow proposed by a participant. Identify which object types might be reused from the BAM Masterdata and which may need to be proposed to the Data Store team.</p>
-<div class="note"><strong>Who can join?</strong> Researchers interested in managing research data with openBIS. No prior Python experience is required. Bring a research workflow you could explain briefly to colleagues.</div>
+
+<div class="note"><strong>Who can join?</strong> Researchers interested in managing research data with openBIS. No prior Python experience is required.</div>
 <h3>What you will learn</h3><ul>
 <li>Run Python cells in a Jupyter Notebook and retrieve existing openBIS objects.</li>
 <li>Explore, filter, update import data and export a list of objects with pyBIS.</li>
-<li>Recognise opportunities to simplify repetitive data management tasks.</li>
-<li>Describe a research workflow in terms of traceable steps, inputs, outputs and relationships.</li>
-<li>Distinguish reusable BAM object types from potential new object-type proposals.</li>
-<li>Understand the institutional workflow for proposing object types to the Data Store team.</li></ul>
+<li>Recognise opportunities to simplify repetitive data management tasks.</li></ul>
+
+
+
 </section>
 
 <section class="step" id="preparation">
@@ -444,108 +444,99 @@ pre code {padding:0; background:transparent; white-space:pre;}
   </p>
 
   <p>
-    The tutorial will also help you follow the
-    <strong>data modelling section</strong> of the workshop.
-    By exploring how research samples, experiments, metadata
-    and their relationships are represented in openBIS,
-    you will be better prepared to discuss your own research
-    workflow and contribute to the collaborative modelling activity.
-  </p>
-
-  <p>
     <strong>Good to know:</strong> The tutorial is recommended,
     not mandatory. The workshop also supports participants
     who have not completed it.
   </p>
 </div>
 
-<p>Prepare for both parts of the workshop by completing these two steps:</p>
+<h3>Set up your computer for pyBIS</h3>
 
-<ol>
-  <li>
-    <strong>Set up your computer for pyBIS.</strong>
-    Follow the computer setup instructions
-    </a>
-    before the workshop. Use the workshop
-    <strong>Microsoft Teams channel</strong>
-    to ask questions and get help with installation or troubleshooting.
-
-    <div class="action-row">
-      <a class="primary"
-         href="../../pybis-computer-setup/"
-         target="_blank"
-         rel="noopener noreferrer">
-        Open computer setup instructions
-      </a>
-    </div>
-  </li>
-
-  <li>
-    <strong>Bring a research workflow for the data modelling activity.</strong>
-    Think of a real workflow from your research that you would like
-    to document and trace more easily in openBIS.
-
-    Read the
-    <a href="data_modelling_group_activity.html"
-       target="_blank"
-       rel="noopener noreferrer">
-      group activity instructions
-    </a>
-    and start filling in the
-    <a href="research_workflow_canvas.html"
-       target="_blank"
-       rel="noopener noreferrer">
-      Research Workflow Canvas
-    </a>
-    
-    before the workshop.
 <p>
-  You will have an opportunity to
-  <strong>pitch your workflow to colleagues</strong>,
-  explain why it matters and invite them to work with you
-  on a draft data model. Your canvas does not need to be complete.
+  Follow the computer setup instructions before the workshop.
+  Use the workshop <strong>Microsoft Teams channel</strong>
+  to ask questions and get help with installation or troubleshooting.
 </p>
 
 <div class="action-row">
   <a class="primary"
-     href="data_modelling_group_activity.html"
+     href="https://bamresearch.github.io/openBIS-data-store-tutorials/pybis-computer-setup/"
      target="_blank"
      rel="noopener noreferrer">
-    Read group activity instructions
-  </a>
-</div>
-
-<div class="action-row">
-  <a class="primary"
-     href="research_workflow_canvas.html"
-     target="_blank"
-     rel="noopener noreferrer">
-    Open Research Workflow Canvas
-  </a>
-</div>
-
-<div class="action-row">
-  <a class="primary"
-     href="research_workflow_canvas.html"
-     target="_blank"
-     rel="noopener noreferrer"
-     onclick="event.preventDefault(); const canvas = window.open(this.href, '_blank'); if (canvas) { canvas.addEventListener('load', () => canvas.print(), { once: true }); }">
-    Print Research Workflow Canvas
+    Open computer setup instructions
   </a>
 </div>
 
 
 
-<div class="note">
-  <strong>Preparation tip:</strong>
-  Choose a workflow you can describe in 2–3 minutes:
-  its goal, main steps, inputs, outputs and the information
-  needed to trace results back to their origins.
-</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <a class="back-to-top" href="#top">Back to top</a></section>
 <section class="step" id="agenda">
-  <h2>3. Agenda</h2><p><span class="pill">Total: 5 hours</span><span class="pill">pyBIS: 3 h 30 min</span><span class="pill">Data modelling: 1 h 30 min</span></p>
+<h2>3. Agenda</h2><p><span class="pill">Total: 5 hours</span><span class="pill">pyBIS: 3 h 30 min</span><span class="pill">Data modelling: 1 h 30 min</span></p>
 <h3>Part 1 — Hands-on pyBIS (210 minutes)</h3>
 <table><thead><tr><th>Time</th><th>Activity</th></tr></thead><tbody>
 <tr><td>30 min</td><td>Getting started: Jupyter, pyBIS, connection and training objects</td></tr>
@@ -554,17 +545,9 @@ pre code {padding:0; background:transparent; white-space:pre;}
 <tr><td>30 min</td><td>Challenge 3: Modify metadata and verify changes in the GUI</td></tr>
 <tr><td>10 min</td><td>Break</td></tr>
 <tr><td>30 min</td><td>Challenge 4: Automate data upload</td></tr>
-<tr><td>30 min</td><td>Challenge 5: Get an overview of register objects and export them</td></tr>
+<tr><td>30 min</td><td>Challenge 5: Get an overview of registered objects and export them</td></tr>
 <tr><td>20 min</td><td>Reflection and wrap-up</td></tr>
 <tr><th>210 min</th><th>Total</th></tr></tbody></table>
-<h3>Part 2 — Conceptual data modelling (90 minutes)</h3>
-<table><thead><tr><th>Time</th><th>Activity</th></tr></thead><tbody>
-<tr><td>5 min</td><td>Representing research workflows and enabling traceability in openBIS</td></tr>
-<tr><td>5 min</td><td>Object types, metadata properties and relationships: Examples</td></tr>
-<tr><td>10 min</td><td>Institutional tools and process for proposing object types to the Data Store team</td></tr>
-<tr><td>50 min</td><td>Small-group activity: From research workflow to data model</td></tr>
-<tr><td>20 min</td><td>Group reports, feedback and next steps</td></tr>
-<tr><th>90 min</th><th>Total</th></tr></tbody></table>
-<div class="action-row"><a class="primary" href="data_modelling_group_activity.html">View group activity</a></div>
+
 <a class="back-to-top" href="#top">Back to top</a></section>
-<footer class="footer"><p>Beyond the GUI · pyBIS and Data Modelling for Research Workflows · BAM Data Store workshop</p></footer></main></body></html>
+<footer class="footer"><p>Beyond the GUI · Hands-On with pyBIS for Research Data Management · BAM Data Store workshop</p></footer></main></body></html>
