@@ -3,7 +3,7 @@
 
 This learning path introduces **pyBIS**, the Python API for openBIS, and explores programmatic data management.
 
-> **Work in progress:** This learning path is currently under development. Its first resource is the introductory **pyBIS Level 0 workshop**, originally prepared for the **Data Store Days at BAM (11–13 November 2026)**. Additional materials may be added over time.
+> **The first resource of this learning path is the introductory **pyBIS Level 0 workshop**, originally prepared for the **Data Store Days at BAM (11–13 November 2026)**.
 
 ## Workshop: pyBIS Level 0
 
@@ -31,24 +31,6 @@ Follow the [computer setup guide](https://bamresearch.github.io/openBIS-data-sto
 ### Browse the workshop
 
 See the [pyBIS Level 0 workshop folder](workshop-pybis-level0/) for the available materials.
-
-## Related workshop: Research Data Modelling
-
-This independent 1.5-hour workshop explores how research workflows, objects, metadata, and relationships can be represented in openBIS.
-
-In small groups, participants develop an initial data modelling proposal based on a research workflow, considering existing BAM object types and potential new types.
-
-### Workshop materials
-
-| Resource | Description |
-|---|---|
-| [Research Data Modelling Workshop](https://bamresearch.github.io/openBIS-data-store-tutorials/workshop_data_modelling/) | Workshop objectives, learning outcomes, preparation, and agenda. |
-| [Data modelling group activity](../workshop_data_modelling/data_modelling_group_activity.html) | Collaborative exercise for mapping research workflows and identifying data modelling and traceability requirements. |
-| [Research Workflow Canvas](../workshop_data_modelling/research_workflow_canvas.html) | Template for documenting workflows, inputs, outputs, metadata, relationships, and candidate object types. |
-
-### Before the workshop
-
-Bring a research workflow that you can discuss during the group activity.
 
 ---
 
